@@ -1,0 +1,14 @@
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\bin\Debug\net8.0\Cripta_RSA_1.exe
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\bin\Debug\net8.0\Cripta_RSA_1.deps.json
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\bin\Debug\net8.0\Cripta_RSA_1.runtimeconfig.json
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\bin\Debug\net8.0\Cripta_RSA_1.dll
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\bin\Debug\net8.0\Cripta_RSA_1.pdb
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\obj\Debug\net8.0\Cripta_RSA_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\obj\Debug\net8.0\Cripta_RSA_1.AssemblyInfoInputs.cache
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\obj\Debug\net8.0\Cripta_RSA_1.AssemblyInfo.cs
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\obj\Debug\net8.0\Cripta_RSA_1.csproj.CoreCompileInputs.cache
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\obj\Debug\net8.0\Cripta_RSA_1.dll
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\obj\Debug\net8.0\refint\Cripta_RSA_1.dll
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\obj\Debug\net8.0\Cripta_RSA_1.pdb
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\obj\Debug\net8.0\Cripta_RSA_1.genruntimeconfig.cache
+C:\Users\vaNov\source\repos\Cripta_RSA_1\Cripta_RSA_1\obj\Debug\net8.0\ref\Cripta_RSA_1.dll
